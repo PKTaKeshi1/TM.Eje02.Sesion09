@@ -1,0 +1,111 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#F5F5F5">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="24dp"
+        android:gravity="center_horizontal">
+
+        <!-- Título -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Firebase Cloud Messaging"
+            android:textSize="20sp"
+            android:textStyle="bold"
+            android:textColor="#1A237E"
+            android:layout_marginBottom="4dp"/>
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Kotlin – Lab 09"
+            android:textSize="13sp"
+            android:textColor="#888888"
+            android:layout_marginBottom="24dp"/>
+
+        <!-- Token FCM -->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Token del dispositivo:"
+            android:textStyle="bold"
+            android:textSize="14sp"
+            android:textColor="#333333"
+            android:layout_marginBottom="6dp"/>
+
+        <TextView
+            android:id="@+id/tvToken"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Obteniendo token…"
+            android:textSize="11sp"
+            android:textColor="#555555"
+            android:background="#FFFFFF"
+            android:padding="12dp"
+            android:fontFamily="monospace"
+            android:layout_marginBottom="8dp"/>
+
+        <!-- Copiar token -->
+        <Button
+            android:id="@+id/btnCopiarToken"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="📋  Copiar Token"
+            android:backgroundTint="#607D8B"
+            android:layout_marginBottom="24dp"/>
+
+        <!-- Obtener token -->
+        <Button
+            android:id="@+id/btnObtenerToken"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="🔄  Actualizar Token"
+            android:backgroundTint="#1565C0"
+            android:layout_marginBottom="12dp"/>
+
+        <!-- Suscribirse al topic -->
+        <Button
+            android:id="@+id/btnSuscribir"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="🔔  Suscribirse al Topic"
+            android:backgroundTint="#2E7D32"
+            android:layout_marginBottom="12dp"/>
+
+        <!-- Desuscribirse del topic -->
+        <Button
+            android:id="@+id/btnDesuscribir"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="🔕  Desuscribirse del Topic"
+            android:backgroundTint="#C62828"
+            android:layout_marginBottom="24dp"/>
+
+        <!-- Estado -->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Estado:"
+            android:textStyle="bold"
+            android:textSize="14sp"
+            android:textColor="#333333"
+            android:layout_marginBottom="6dp"/>
+
+        <TextView
+            android:id="@+id/tvEstado"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Iniciando…"
+            android:textSize="13sp"
+            android:textColor="#1A237E"
+            android:background="#E3F2FD"
+            android:padding="12dp"/>
+
+    </LinearLayout>
+</ScrollView>
